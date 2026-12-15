@@ -58,9 +58,6 @@
 
             <h1>About Company</h1>
 
-            <a href="contact.php" class="hero-btn">
-                KNOW MORE
-            </a>
         </div>
     </section>
 

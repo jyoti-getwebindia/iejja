@@ -58,19 +58,152 @@
    <!--==================================================-->
    <!-- Start Euildint Slider Area -->
    <!--==================================================-->
-   <section class="hero-banner">
-      <div class="hero-overlay"></div>
+   <!--Start Main Slider Two-->
+ <style>
+ 
 
-      <div class="hero-content">
-         <span>TRUSTED STORAGE SOLUTIONS</span>
 
-         <h1>Leading Display Racks<br>Manufacturer</h1>
+  .slider-container {
+    position: relative;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    /* aspect-ratio: 16 / 9; */
+    overflow: hidden;
+  }
 
-         <a href="contact.php" class="hero-btn">
-            KNOW MORE
-         </a>
-      </div>
-   </section>
+  .slider-wrapper {
+    display: flex;
+    transition: transform 0.6s ease-in-out;
+    width: 100%;
+  }
+
+  .slider-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    flex-shrink: 0;
+  }
+
+  /* Buttons */
+  .slider-button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.5);
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    font-size: 24px;
+    cursor: pointer;
+    padding: 10px;
+    z-index: 5;
+    transition: background 0.3s ease;
+  }
+
+  .slider-button:hover {
+    background: rgba(0, 0, 0, 0.7);
+  }
+
+  .slider-button.prev {
+    left: 10px;
+  }
+
+  .slider-button.next {
+    right: 10px;
+  }
+
+  /* Responsive adjustments */
+  @media (max-width: 768px) {
+    .slider-container {
+      aspect-ratio: 4 / 3;
+    }
+
+    .slider-button {
+      font-size: 20px;
+      padding: 8px;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .slider-container {
+      aspect-ratio: 2 / 0;
+    }
+
+    .slider-button {
+      font-size: 18px;
+      padding: 6px;
+    }
+  }
+</style>
+
+<div class="slider-container">
+  <div class="slider-wrapper">
+    <img src="assets/images/2.jpg" alt="Slide 1">
+    <img src="assets/images/3.jpg" alt="Slide 2">
+    <img src="assets/images/4.jpg" alt="Slide 2">
+     <img src="assets/images/5.jpg" alt="Slide 2">
+  </div>
+
+  <button class="slider-button prev">&#10094;</button>
+  <button class="slider-button next">&#10095;</button>
+</div>
+
+<script>
+  const wrapper = document.querySelector('.slider-wrapper');
+  const images = document.querySelectorAll('.slider-wrapper img');
+  const prevButton = document.querySelector('.slider-button.prev');
+  const nextButton = document.querySelector('.slider-button.next');
+
+  let index = 0;
+  const totalSlides = images.length;
+  let interval;
+
+  function updateSlider() {
+    wrapper.style.transform = `translateX(-${index * 100}%)`;
+  }
+
+  function nextSlide() {
+    index = (index + 1) % totalSlides;
+    updateSlider();
+  }
+
+  function prevSlide() {
+    index = (index - 1 + totalSlides) % totalSlides;
+    updateSlider();
+  }
+
+  function startAutoSlide() {
+    interval = setInterval(nextSlide, 4000);
+  }
+
+  function stopAutoSlide() {
+    clearInterval(interval);
+  }
+
+  nextButton.addEventListener('click', () => {
+    stopAutoSlide();
+    nextSlide();
+    startAutoSlide();
+  });
+
+  prevButton.addEventListener('click', () => {
+    stopAutoSlide();
+    prevSlide();
+    startAutoSlide();
+  });
+
+  // Swipe for mobile
+  let startX = 0;
+  wrapper.addEventListener('touchstart', e => (startX = e.touches[0].clientX));
+  wrapper.addEventListener('touchend', e => {
+    const endX = e.changedTouches[0].clientX;
+    if (startX - endX > 50) nextSlide(); // swipe left
+    if (endX - startX > 50) prevSlide(); // swipe right
+  });
+
+  startAutoSlide();
+</script>
 
 
     
@@ -395,57 +528,81 @@
 
       </div>
    </div>
-   <section class="ieja-section">
+ 
+<section class="ieja-section">
 
-      <div class="heading">
-         <small>SMART • STRONG • FUNCTIONAL</small>
-         <h1>Complete Display Solutions</h1>
-         <p>
-            Quality racks and retail display solutions designed for modern stores.
-         </p>
-      </div>
+  <div class="heading">
+    <small>SMART • STRONG • FUNCTIONAL</small>
+    <h1>Complete Display Solutions</h1>
+    <p>
+      Quality racks and retail display solutions designed for modern stores.
+    </p>
+  </div>
 
-      <div class="cards">
+  <div class="cards">
 
-         <div class="card">
-            <div class="ieja-rack-icon">▤</div>
+    <!-- Category 1 -->
+    <div class="card">
+      <div class="ieja-rack-icon">▤</div>
+      <h2>Supermarket Display Racks</h2>
+      <ul>
+        <li>Grocery Display Racks</li>
+        <li>Wall Display Racks (6 Ft, 7 Ft, 8 Ft)</li>
+        <li>Center Racks</li>
+        <li>End Cap Racks / Gondola Racks</li>
+        <li>Modern Kirana Store Racks</li>
+        <li>Wall Mount Channel Racks</li>
+        <li>Fruits & Vegetables Racks</li>
+        <li>Garments Racks</li>
+        <li>Footwear Racks</li>
+        <li>Slotted Angle Racks</li>
+      </ul>
+    </div>
 
-            <h2>Display Racks</h2>
+    <!-- Category 2 -->
+    
+<!-- Category 2 -->
+<div class="card">
+  <div class="ieja-rack-icon">⚙</div>
+  <h2>Storage & Warehouse Racks</h2>
+  <ul>
+    <li>Dark Store Racks (All 10 Min Delivery)</li>
+    <li>Heavy Duty Racks</li>
+  </ul>
 
-            <ul>
-               <li>Wall Display Rack</li>
-               <li>Center Display Rack</li>
-               <li>End Cap Rack</li>
-            </ul>
-         </div>
+  <h2>Office Furniture</h2>
+  <ul>
+    <li>Office Almirah</li>
+    <li>Glass Door Almirah</li>
+    <li>Book Shelf</li>
+    <li>File Cabinet</li>
+    <li>Office Table</li>
+    <li>Seating Chair</li>
+    <li>3 Seater Visitor Waiting Area Chair</li>
+    <li>Class Room Desks</li>
+  </ul>
+</div>
 
-         <div class="card">
-            <div class="ieja-rack-icon">⚙</div>
 
-            <h2>Quality & Strength</h2>
+    <!-- Category 3 -->
+    <div class="card">
+      <div class="ieja-rack-icon">🛒</div>
+      <h2>Supermarket Display Store Accessories</h2>
+      <ul>
+        <li>Shopping Basket</li>
+        <li>Shopping Trolley</li>
+        <li>Cash Counters</li>
+        <li>Broom Stand</li>
+        <li>Plastic Pallet</li>
+        <li>Plastic Crates</li>
+        <li>Plastic Bins</li>
+      </ul>
+    </div>
 
-            <ul>
-               <li>High Quality CRC Sheet</li>
-               <li>Phosphating Treatment</li>
-               <li>Quality Coating Powder</li>
-            </ul>
-         </div>
+  </div>
 
-         <div class="card">
-            <div class="ieja-rack-icon">🛒</div>
+</section>
 
-            <h2>Retail Solutions</h2>
-
-            <ul>
-               <li>Vegetable & Fruits Rack</li>
-               <li>Cash / Billing Counter</li>
-               <li>Slotted Angle Rack</li>
-            </ul>
-         </div>
-
-      </div>
-
-   </section>
 
 
    <style>
@@ -592,7 +749,7 @@
 
          overflow: hidden;
 
-         background-image: url("assets/images/5.jpg");
+         background-image: url("assets/images/3.png");
          background-size: cover;
          background-position: center;
          background-repeat: no-repeat;
@@ -875,6 +1032,326 @@
       </div>
    </div> -->
   
+<section class="client-section">
+    <div class="client-container">
+
+        <div class="client-heading">
+            <span>OUR TRUSTED PARTNERS</span>
+            <h2>Our Valuable Clients</h2>
+            <p>Trusted by leading organizations across different industries.</p>
+        </div>
+
+        <div class="client-list">
+
+            <div class="client-row">
+                <div class="client-number">01</div>
+                <div class="client-logo">
+                    <img src="assets/images/clients/lic.png" alt="LIC">
+                </div>
+                <div class="client-info">
+                    <h3>Life Insurance Corporation of India</h3>
+                    <p>Civil Lines, Kanpur, Uttar Pradesh</p>
+                </div>
+                <div class="client-work">
+                    <span></span> Slotted Angle Racks
+                </div>
+            </div>
+
+            <div class="client-row">
+                <div class="client-number">02</div>
+                <div class="client-logo">
+                    <img src="assets/images/clients/icat.png" alt="ICAT">
+                </div>
+                <div class="client-info">
+                    <h3>International Centre for Automotive Technology (ICAT)</h3>
+                    <p>Manesar, Haryana</p>
+                </div>
+                <div class="client-work">
+                    <span></span> Warehouse Storage Racks
+                </div>
+            </div>
+
+            <div class="client-row">
+                <div class="client-number">03</div>
+                <div class="client-logo">
+                    <img src="assets/images/clients/lic.png" alt="LIC">
+                </div>
+                <div class="client-info">
+                    <h3>Life Insurance Corporation of India</h3>
+                    <p>Haldwani, Uttarakhand</p>
+                </div>
+                <div class="client-work">
+                    <span></span> Slotted Angle Rack
+                </div>
+            </div>
+
+            <div class="client-row">
+                <div class="client-number">04</div>
+                <div class="client-logo">
+                    <img src="assets/images/clients/cil.png" alt="Coal India">
+                </div>
+                <div class="client-info">
+                    <h3>Coal India Limited</h3>
+                    <p>Ranchi, Jharkhand</p>
+                </div>
+                <div class="client-work">
+                    <span></span> Slotted Angle Racks
+                </div>
+            </div>
+
+            <div class="client-row">
+                <div class="client-number">05</div>
+                <div class="client-logo">
+                    <img src="assets/images/clients/iti.png" alt="ITI Limited">
+                </div>
+                <div class="client-info">
+                    <h3>ITI Limited</h3>
+                    <p>Mankapur, Gonda, Uttar Pradesh</p>
+                </div>
+                <div class="client-work">
+                    <span></span> GI Trays Work
+                </div>
+            </div>
+
+            <div class="client-row">
+                <div class="client-number">06</div>
+                <div class="client-logo">
+                    <img src="assets/images/clients/cbse.png" alt="CBSE">
+                </div>
+                <div class="client-info">
+                    <h3>CBSE Regional Office</h3>
+                    <p>Gurugram, Haryana</p>
+                </div>
+                <div class="client-work">
+                    <span></span> General Storage Racks
+                </div>
+            </div>
+
+            <div class="client-row">
+                <div class="client-number">07</div>
+                <div class="client-logo">
+                    <img src="assets/images/clients/scintilla.png" alt="Scintilla Solar">
+                </div>
+                <div class="client-info">
+                    <h3>Scintilla Solar Corporation</h3>
+                    <p>Haldwani, Uttarakhand</p>
+                </div>
+                <div class="client-work">
+                    <span></span> General Storage Racks
+                </div>
+            </div>
+
+            <div class="client-row">
+                <div class="client-number">08</div>
+                <div class="client-logo">
+                    <img src="assets/images/clients/asc.png" alt="ASC">
+                </div>
+                <div class="client-info">
+                    <h3>Agriculture & Soil Conservation</h3>
+                    <p>Almora, Uttarakhand</p>
+                </div>
+                <div class="client-work">
+                    <span></span> General Storage Racks
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+<style>
+.client-section {
+    padding: 65px 15px;
+    background: #f8fafc;
+    font-family: inherit;
+}
+
+.client-container {
+    max-width: 1250px;
+    margin: auto;
+}
+
+.client-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.client-heading span {
+    color: #f36b16;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.client-heading h2 {
+    font-size: 34px;
+    color: #202b38;
+    margin: 10px 0;
+    font-weight: 700;
+}
+
+.client-heading p {
+    color: #68727e;
+    font-size: 15px;
+}
+
+.client-list {
+    background: #fff;
+    border: 1px solid #e5e9ed;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.client-row {
+    display: grid;
+    grid-template-columns: 65px 135px minmax(250px, 1fr) 300px;
+    align-items: center;
+    gap: 20px;
+    padding: 12px 20px;
+    min-height: 82px;
+    border-bottom: 1px solid #e5e9ed;
+    transition: 0.3s;
+}
+
+.client-row:last-child {
+    border-bottom: none;
+}
+
+.client-row:nth-child(even) {
+    background: #f9fafb;
+}
+
+.client-row:hover {
+    background: #fff5ed;
+}
+
+.client-number {
+    color: #e96b1b;
+    font-size: 21px;
+    font-weight: 800;
+}
+
+.client-logo {
+    width: 115px;
+    height: 62px;
+    background: #fff;
+    border: 1px solid #e1e5e9;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 7px;
+}
+
+.client-logo img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+.client-info h3 {
+    font-size: 17px;
+    color: #202b38;
+    font-weight: 700;
+    margin: 0 0 4px;
+    line-height: 1.4;
+}
+
+.client-info p {
+    font-size: 14px;
+    color: #68727e;
+    margin: 0;
+}
+
+.client-work {
+    font-size: 16px;
+    font-weight: 600;
+    color: #263442;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.client-work span {
+    width: 9px;
+    height: 9px;
+    min-width: 9px;
+    background: #f36b16;
+    border-radius: 2px;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .client-row {
+        grid-template-columns: 45px 100px 1fr;
+        gap: 12px;
+    }
+
+    .client-logo {
+        width: 95px;
+        height: 55px;
+    }
+
+    .client-work {
+        grid-column: 3;
+        font-size: 14px;
+        margin-top: 5px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+
+    .client-section {
+        padding: 40px 12px;
+    }
+
+    .client-heading h2 {
+        font-size: 25px;
+    }
+
+    .client-heading p {
+        font-size: 13px;
+    }
+
+    .client-row {
+        grid-template-columns: 35px 75px 1fr;
+        gap: 10px;
+        padding: 13px 10px;
+    }
+
+    .client-number {
+        font-size: 16px;
+    }
+
+    .client-logo {
+        width: 72px;
+        height: 52px;
+        padding: 5px;
+    }
+
+    .client-info h3 {
+        font-size: 13px;
+        line-height: 1.4;
+    }
+
+    .client-info p {
+        font-size: 12px;
+        line-height: 1.4;
+    }
+
+    .client-work {
+        grid-column: 3;
+        font-size: 12px;
+        margin-top: 3px;
+    }
+
+    .client-work span {
+        width: 7px;
+        height: 7px;
+        min-width: 7px;
+    }
+}
+</style>
 <!-- ===== TRUST FEATURES SECTION ===== -->
 
 <section class="trust-features">

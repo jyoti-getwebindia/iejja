@@ -65,7 +65,7 @@
 .topbar-discription a {
     font-size: 14px;
     font-weight: 400;
-    color: #f6433c;
+    color: #ff6600;
     display: inline-block;
 }
 
@@ -152,7 +152,7 @@
 }
 
 .header-munu ul li a:hover {
-    color: #f6433c;
+    color: #ff6600;
 }
 
 .header-munu ul li a::before {
@@ -163,7 +163,7 @@
     left: 0;
     right: 0;
     top: 58px;
-    background: #f6433c;
+    background: #ff6600;
     margin: auto;
     transition: .5s;
 }
@@ -209,7 +209,7 @@
 }
 
 .header-social ul li a.acitve i {
-    color: #f6433c;
+    color: #ff6600;
 }
 
 /* sticky css */
@@ -244,7 +244,7 @@
     -webkit-box-shadow: 0px 1px 3px rgb(0 0 0 / 30%);
     transition: .5s;
     visibility: hidden;
-    border-top: 2px solid #f6433c;
+    border-top: 2px solid #ff6600;
     opacity: 0;
     z-index: 11;
 }
@@ -268,7 +268,7 @@
 
 .header-munu ul .sub-menu ul li a:hover {
     margin-left: 7px !important;
-    color: #f6433c;
+    color: #ff6600;
 }
 
 .header-munu ul .sub-menu ul li a::before {
@@ -333,18 +333,18 @@
     color: #FFF;
     font-size: 16px;
     font-weight: 400;
-    background: #f6433c;
+    background: #080c70;
     padding: 11px 28px;
     border-radius: 3px;
     position: relative;
     z-index: 1;
     overflow: hidden;
     transition: .5s;
-    border: 1px solid #f6433c;
+    border: 1px solid #080c70;
 }
 
 .eulding-btn a:hover {
-    color: #f6433c;
+    color: #ff6600;
     border: 1px solid;
 }
 
@@ -544,7 +544,7 @@
 
 .section-sub-title h4 {
     font-size: 22px;
-    color: #f6433c;
+    color: #ff6600;
     font-weight: 500;
     text-transform: uppercase;
     line-height: 26px;
@@ -664,7 +664,7 @@
 
 .about-area .barfiller .tip {
     font-size: 16px;
-    color: #f6433c;
+    color: #ff6600;
     font-weight: 500;
     top: -37px;
     padding: 1px 6px;
@@ -686,7 +686,7 @@
 }
 
 .about-area span.fill {
-    background: #f6433c !important;
+    background: #ff6600 !important;
     border-radius: 7px;
 }
 
@@ -807,7 +807,7 @@
 }
 
 .service-text h4 a:hover {
-    color: #f6433c;
+    color: #ff6600;
 }
 
 .service-text p {
@@ -829,11 +829,11 @@
 }
 
 .service-text a:hover {
-    color: #f6433c;
+    color: #ff6600;
 }
 
 .service-text a i {
-    color: #f6433c;
+    color: #ff6600;
     margin-left: 5px;
     font-size: 17px;
 }
@@ -853,7 +853,7 @@
 
 .service-title h4 {
     font-size: 24px;
-    color: #f6433c;
+    color: #ff6600;
     font-weight: 500;
 }
 
@@ -1036,7 +1036,7 @@ a:not([href]):not([class]):hover {
 
 .accordion li p span {
     margin-bottom: 13px;
-    color: #f6433c;
+    color: #ff6600;
     font-size: 16px;
     font-weight: 500;
 }
@@ -1523,7 +1523,7 @@ a:not([href]):not([class]):hover {
 .footer-wiget-social ul li a i {
     color: #ffffff;
     font-size: 20px;
-    background: #f6433c;
+    background: #ff6600;
     transition: .5s;
     height: 42px;
     width: 42px;
@@ -1833,7 +1833,7 @@ a:not([href]):not([class]):hover {
     animation: 500ms running fadeInUp;
     -webkit-box-shadow: 0 10px 15px rgba(25, 25, 25, 0.1);
     transition: 0.5s !important;
-    background: #f6433c !important;
+    background: #ff6600 !important;
     z-index: 9999 !important;
     animation-name: slideInDown;
     padding: 0 30px;
@@ -1930,7 +1930,7 @@ a:not([href]):not([class]):hover {
 }
 
 .slider-social-menu ul li a:hover i {
-    border: 1px solid #f6433c;
+    border: 1px solid #ff6600;
 }
 
 .slider-social-menu ul li a i::after {
@@ -1940,7 +1940,7 @@ a:not([href]):not([class]):hover {
     right: 0;
     top: 0;
     bottom: 0;
-    background: #f6433c;
+    background: #ff6600;
     margin: auto;
     transform: scale(0);
     z-index: -1;
@@ -2001,7 +2001,7 @@ a:not([href]):not([class]):hover {
     background: rgba(255, 102, 0, 0.3);
     text-align: center;
     border-radius: 50%;
-    color: #f6433c;
+    color: #ff6600;
     font-size: 16px;
     font-weight: 400;
     transition: .5s;
@@ -2030,11 +2030,11 @@ a:not([href]):not([class]):hover {
 }
 
 .feature-items-box:hover .feature-text a {
-    color: #f6433c;
+    color: #ff6600;
 }
 
 .feature-text a i {
-    color: #f6433c;
+    color: #ff6600;
     margin-left: 3px;
 }
 
@@ -2054,7 +2054,7 @@ a:not([href]):not([class]):hover {
     bottom: 0;
     width: 280px;
     height: 250px;
-    background: #f6433c;
+    background: #ff6600;
     padding: 60px 41px 0;
 }
 
@@ -2134,7 +2134,7 @@ a:not([href]):not([class]):hover {
 }
 
 .history-single-box:hover .history-content a {
-    color: #f6433c;
+    color: #ff6600;
 }
 
 /* history items box css */
@@ -2171,7 +2171,7 @@ a:not([href]):not([class]):hover {
 }
 
 .history-items-box:hover .history-text h4 a {
-    color: #f6433c;
+    color: #ff6600;
 }
 
 .history-icon a i {
@@ -2232,7 +2232,7 @@ a:not([href]):not([class]):hover {
 .video-icon a {
     height: 120px;
     width: 120px;
-    background: #f6433c;
+    background: #ff6600;
     text-align: center;
     display: inline-block;
     border: 10px solid #fff;
@@ -2277,7 +2277,7 @@ a:not([href]):not([class]):hover {
 }
 
 .service-items-box:hover .service-items-content h4 a {
-    color: #f6433c;
+    color: #ff6600;
 }
 
 .service-items-content p {
@@ -2308,7 +2308,7 @@ a:not([href]):not([class]):hover {
 }
 
 .service-items-box:hover .service-items-icon {
-    background: #f6433c;
+    background: #ff6600;
 }
 
 .service-items-icon img {
@@ -2351,7 +2351,7 @@ a:not([href]):not([class]):hover {
 
 .team-icon ul {
     list-style: none;
-    background: #f6433c;
+    background: #ff6600;
     padding: 3px 12px 11px;
 }
 
@@ -2394,7 +2394,7 @@ a:not([href]):not([class]):hover {
     left: 0;
     right: 0;
     bottom: 0;
-    background: #f6433c;
+    background: #ff6600;
     transform: scale(0);
     z-index: -1;
     transition: .5s;
@@ -2431,7 +2431,7 @@ a:not([href]):not([class]):hover {
 }
 
 .team-items-box:hover .team-content h4 a {
-    color: #f6433c;
+    color: #ff6600;
 }
 
 .team-content span {
@@ -2538,7 +2538,7 @@ a:not([href]):not([class]):hover {
 }
 
 .blog-single-box.style-two:hover .blog-meta-info span i {
-    color: #f6433c;
+    color: #ff6600;
 }
 
 .blog-title.style-two {
@@ -2568,7 +2568,7 @@ a:not([href]):not([class]):hover {
 }
 
 .blog-single-box.style-two:hover .blog-icon a i {
-    color: #f6433c;
+    color: #ff6600;
 }
 
 
@@ -2639,7 +2639,7 @@ section.banner-section.style-three {
 .about-list ul li i {
     font-size: 20px;
     margin-right: 9px;
-    color: #f6433c;
+    color: #ff6600;
 }
 
 
@@ -2661,7 +2661,7 @@ section.banner-section.style-three {
     content: "";
     height: 3px;
     width: 0;
-    background: #f6433c;
+    background: #ff6600;
     left: 0;
     top: 0;
     right: 0;
@@ -2695,7 +2695,7 @@ section.banner-section.style-three {
     content: "";
     width: 100%;
     height: 100%;
-    background: #f6433c;
+    background: #ff6600;
     top: 0;
     left: 0;
     right: 0;
@@ -2747,7 +2747,7 @@ section.banner-section.style-three {
 .service-items-icon-two i {
     height: 40px;
     width: 40px;
-    background: #f6433c;
+    background: #ff6600;
     display: inline-block;
     text-align: center;
     line-height: 40px;
@@ -2796,7 +2796,7 @@ section.banner-section.style-three {
 }
 
 .service-disctription span a {
-    color: #f6433c;
+    color: #ff6600;
     font-size: 18px;
     font-weight: 400;
     text-decoration-line: underline;
@@ -2868,7 +2868,7 @@ section.banner-section.style-three {
 }
 
 .faq-icon-thumb {
-    background: #f6433c;
+    background: #ff6600;
     display: inline-block;
     height: 80px;
     width: 80px;
@@ -2912,7 +2912,7 @@ section.banner-section.style-three {
 }
 
 .faq-single-box:hover .faq-title h4 {
-    color: #f6433c;
+    color: #ff6600;
 }
 
 .faq-title span {
@@ -2929,7 +2929,7 @@ section.banner-section.style-three {
     height: 20px;
     line-height: 21px;
     display: inline-block;
-    background: #f6433c;
+    background: #ff6600;
     text-align: center;
     border-radius: 50%;
     font-size: 10px;
@@ -3002,7 +3002,7 @@ section.banner-section.style-three {
     left: 0;
     right: 0;
     top: 0;
-    background: #f6433c;
+    background: #ff6600;
     transform: scale(0);
     z-index: -1;
     border-radius: 50%;
@@ -3036,7 +3036,7 @@ section.banner-section.style-three {
 }
 
 .work-process-single-box:hover .work-process-content h4 a {
-    color: #f6433c;
+    color: #ff6600;
 }
 
 .work-process-content p {
@@ -3066,7 +3066,7 @@ section.banner-section.style-three {
     left: 0;
     right: 0;
     bottom: 0;
-    background-color: #f6433c8c;
+    background-color: #ff66008c;
     position: absolute;
     z-index: 0;
 }
@@ -3171,7 +3171,7 @@ section.banner-section.style-three {
 }
 
 .testi-rating i {
-    color: #f6433c;
+    color: #ff6600;
     font-size: 18px;
     margin-right: 5px;
 }
@@ -3225,7 +3225,7 @@ section.banner-section.style-three {
 .bratcome-text ul li {
     display: inline-block;
     margin-right: 15px;
-    color: #f6433c;
+    color: #ff6600;
     font-size: 18px;
     font-weight: 500;
     line-height: 28px;
@@ -3233,7 +3233,7 @@ section.banner-section.style-three {
 
 .bratcome-text ul li a {
     display: inline-block;
-    color: #f6433c;
+    color: #ff6600;
     font-size: 18px;
     line-height: 28px;
     font-weight: 500;
@@ -3293,7 +3293,7 @@ section.banner-section.style-three {
 }
 
 .service-details-content h4 a:hover {
-    color: #f6433c;
+    color: #ff6600;
 }
 
 /* widget search box */
@@ -3317,11 +3317,11 @@ section.banner-section.style-three {
     position: relative;
     color: #606060;
     font-weight: 400;
-    border: 1px solid #f6433c;
+    border: 1px solid #ff6600;
 }
 
 .widget_search input::placeholder {
-    color: #f6433c;
+    color: #ff6600;
     font-size: 16px;
     font-weight: 500;
 }
@@ -3336,7 +3336,7 @@ button.icons {
     top: 0;
     height: 60px;
     width: 60px;
-    background: #f6433c;
+    background: #ff6600;
     border-radius: 0 3px 3px 0;
 }
 
@@ -3364,7 +3364,7 @@ button.icons {
     content: "";
     height: 2px;
     width: 58px;
-    background: #f6433c;
+    background: #ff6600;
     left: 0;
     bottom: -10px;
 }
@@ -3390,7 +3390,7 @@ button.icons {
     right: 0;
     margin: auto;
     transition: all 0.5s linear 0s;
-    background-color: #f6433c;
+    background-color: #ff6600;
     content: "";
     z-index: -1;
 }
@@ -3448,7 +3448,7 @@ button.icons {
     width: 0%;
     right: 0;
     margin: auto;
-    background: #f6433c;
+    background: #ff6600;
     z-index: -1;
     border-radius: 3px;
     transition: .5s;
@@ -3478,7 +3478,7 @@ button.icons {
 
 .blog-quote-conent i {
     font-size: 30px;
-    color: #f6433c;
+    color: #ff6600;
 }
 
 .blog-quote-conent p {
@@ -3490,7 +3490,7 @@ button.icons {
 }
 
 .blog-quote-conent h4 {
-    color: #f6433c;
+    color: #ff6600;
     font-size: 24px;
     font-weight: 500;
     position: relative;
@@ -3502,7 +3502,7 @@ button.icons {
     content: "";
     height: 3px;
     width: 40px;
-    background: #f6433c;
+    background: #ff6600;
     top: 14px;
     left: -50px;
 }
@@ -3527,7 +3527,7 @@ button.icons {
     height: 90px;
     width: 90px;
     background: #fff;
-    color: #f6433c;
+    color: #ff6600;
     text-align: center;
     font-size: 50px;
     display: inline-block;
@@ -3553,7 +3553,7 @@ button.icons {
 }
 
 .blog-standard-meta span:hover {
-    color: #f6433c;
+    color: #ff6600;
 }
 
 .blog-standard-meta span::before {
@@ -3576,7 +3576,7 @@ button.icons {
 }
 
 .blog-standard-content h4 a:hover {
-    color: #f6433c;
+    color: #ff6600;
 }
 
 .blog-standard-content p {
@@ -3665,7 +3665,7 @@ button.icons {
     left: 0;
     right: 0;
     bottom: 0;
-    background: #f6433c;
+    background: #ff6600;
     transform: scale(0);
     border-radius: 50%;
     z-index: -1;
@@ -3697,7 +3697,7 @@ button.icons {
 
 .recent-widget-meta span i {
     margin-right: 5px;
-    color: #f6433c;
+    color: #ff6600;
 }
 
 .recent-widget-title h4 a {
@@ -3710,7 +3710,7 @@ button.icons {
 }
 
 .recent-widget-title h4 a:hover {
-    color: #f6433c;
+    color: #ff6600;
 }
 
 
@@ -3749,7 +3749,7 @@ button.icons {
 }
 
 .blog-details-meta span i {
-    color: #f6433c;
+    color: #ff6600;
     margin-right: 5px;
 }
 
@@ -3775,17 +3775,17 @@ button.icons {
 }
 
 .blog-details-list ul li:hover {
-    color: #f6433c;
+    color: #ff6600;
 }
 
 .blog-details-list ul li.active {
-    color: #f6433c;
+    color: #ff6600;
 }
 
 .blog-details-list ul li i {
     font-size: 22px;
     padding-right: 8px;
-    color: #f6433c;
+    color: #ff6600;
 }
 
 
@@ -3832,7 +3832,7 @@ button.icons {
     width: 0%;
     right: 0;
     margin: auto;
-    background: #f6433c;
+    background: #ff6600;
     z-index: -1;
     border-radius: 3px;
     transition: .5s;
@@ -3855,11 +3855,11 @@ button.icons {
     width: 45px;
     height: 45px;
     line-height: 45px;
-    border: 1px solid #f6433c;
+    border: 1px solid #ff6600;
     display: inline-block;
     text-align: center;
     border-radius: 50%;
-    color: #f6433c;
+    color: #ff6600;
     position: relative;
     z-index: 1;
     transition: .5s;
@@ -3876,7 +3876,7 @@ button.icons {
     left: 0;
     right: 0;
     bottom: 0;
-    background: #f6433c;
+    background: #ff6600;
     border-radius: 50%;
     transform: scale(0);
     z-index: -1;
@@ -3949,7 +3949,7 @@ button.icons {
 
 .blog-details-area .owl-prev i {
     background: none;
-    color: #f6433c;
+    color: #ff6600;
     margin-right: -10px;
     font-size: 16px;
 }
@@ -3966,7 +3966,7 @@ button.icons {
 
 .blog-details-area .owl-next i {
     background: none;
-    color: #f6433c;
+    color: #ff6600;
     margin-left: -10px;
     font-size: 16px;
 }
@@ -3992,7 +3992,7 @@ button.icons {
     bottom: -10px;
     width: 70px;
     height: 3px;
-    background: #f6433c;
+    background: #ff6600;
     content: "";
     left: 0;
 }
@@ -4086,7 +4086,7 @@ button.icons {
     width: 0%;
     right: 0;
     margin: auto;
-    background: #f6433c;
+    background: #ff6600;
     z-index: -1;
     border-radius: 3px;
     transition: .5s;
@@ -4111,7 +4111,7 @@ button.icons {
     bottom: -10px;
     width: 70px;
     height: 3px;
-    background: #f6433c;
+    background: #ff6600;
     content: "";
     left: 0;
 }
@@ -4156,7 +4156,7 @@ button.icons {
     width: 210px;
     height: 60px;
     border-radius: 3px;
-    background-color: #f6433c;
+    background-color: #ff6600;
     border: 0;
     outline: 0;
     font-size: 19px;
@@ -4255,7 +4255,7 @@ button.icons {
 
 .project-rating i {
     margin: 12px 5px 30px;
-    color: #f6433c;
+    color: #ff6600;
 }
 
 .project-details-area .title h4 {
@@ -4287,7 +4287,7 @@ button.icons {
     -moz-border-radius: 50%;
     -ms-border-radius: 50%;
     -o-border-radius: 50%;
-    background: #f6433c;
+    background: #ff6600;
 }
 
 
@@ -4371,7 +4371,7 @@ button.icons {
     left: 0;
     right: 0;
     bottom: 0;
-    background: #f6433c;
+    background: #ff6600;
     border-radius: 50%;
     transform: scale(0);
     transition: .5s;
@@ -4441,7 +4441,7 @@ span.process-bar {
 }
 
 span.fill {
-    background: #f6433c !important;
+    background: #ff6600 !important;
     border-radius: 3px;
 }
 
@@ -4517,7 +4517,7 @@ span.fill {
 
 .contact-icon i {
     font-size: 40px;
-    color: #f6433c;
+    color: #ff6600;
 }
 
 .contact-content h4 {
@@ -4670,7 +4670,7 @@ span.fill {
 .sidebar-group ul.list-style-one li i {
     font-size: 20px;
     font-weight: 600;
-    color: #f6433c;
+    color: #ff6600;
     margin: 0 10px 0 0px;
 }
 
@@ -4701,7 +4701,7 @@ span.fill {
 
 .sidebar-group ul.social-box li a:hover {
     background: var(--primary-color);
-    color: #f6433c;
+    color: #ff6600;
 }
 
 
@@ -5007,7 +5007,7 @@ span.flaticon-multiply i {
     color: #fff;
     top: 3px;
     z-index: 1;
-    background: #f6433c;
+    background: #ff6600;
 }
 
 .top-wrap .go-top-button i {
@@ -5030,7 +5030,7 @@ span.flaticon-multiply i {
     animation: ripple 1.6s ease-out infinite;
     opacity: 0;
     background-image: -moz-linear-gradient(0deg, #69DDCC 0%, #69DDCC 100%);
-    background-image: -webkit-linear-gradient(0deg, #f6433c 0%, #f6433c 100%);
+    background-image: -webkit-linear-gradient(0deg, #ff6600 0%, #ff6600 100%);
     border-radius: 100%;
 }
 
@@ -5092,7 +5092,7 @@ span.flaticon-multiply i {
     border-radius: 50%;
     transition: all 1s 1s ease;
     border: 3px solid transparent;
-    border-top-color: #f6433c;
+    border-top-color: #ff6600;
     -webkit-animation: spin 1.5s linear infinite;
     -moz-animation: spin 1.5s linear infinite;
     -o-animation: spin 1.5s linear infinite;
@@ -5248,7 +5248,7 @@ span.flaticon-multiply i {
 }
 
 .main-heading-title {
-    background-color: #f6433c;
+    background-color: #ff6600;
     box-shadow: rgba(50, 50, 93, 0.25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
     border-radius: 5px;
 }
@@ -5462,7 +5462,7 @@ section.why-us {
 
 .count-area {
     position: relative;
-    background: #f6433c;
+    background: #ff6600;
     padding: 40px 0px 50px;
     text-align: center;
     color: #fff;
@@ -5517,8 +5517,8 @@ section.why-us {
 
 .banner-btn a {
     padding: 14px 40px;
-    border-color: #f6433c;
-    background: #f6433c;
+    border-color: #ff6600;
+    background: #ff6600;
     margin: 0px 10px;
     font-size: 18px;
 }
@@ -5538,7 +5538,7 @@ section.why-us {
 }
 
 .callbtn a i {
-    color: #f6433c;
+    color: #ff6600;
     font-size: 45px;
     margin-right: 20px;
 }
@@ -5812,15 +5812,15 @@ select:focus {
 }
 
 .page-banner .bratcome-text ul li a:hover {
-    color: #f6433c;
+    color: #ff6600;
 }
 
 .page-banner .bratcome-text ul li a {
-    color: #f6433c;
+    color: #ff6600;
 }
 
 .bratcome-text ul li:hover {
-    color: #f6433c;
+    color: #ff6600;
 }
 
 .slider-sec .owl-nav {
@@ -5856,7 +5856,7 @@ select:focus {
 
 .heading-h3 {
     font-weight: 600;
-    color: #f6433c;
+    color: #ff6600;
     font-size: 24px;
     line-height: 30px;
     margin-top: 0px;
@@ -5877,7 +5877,7 @@ select:focus {
     margin-bottom: 10px;
 }
 .main-page .blog-details-list ul li:hover{
-    color: #f6433c;
+    color: #ff6600;
 }
 .main-page .blog-details-list ul li p{
     margin-bottom: 0px;
@@ -6017,7 +6017,7 @@ h2{
 }
 .modal-content h3 {
     text-align: center;
-    background: #f6433c;
+    background: #ff6600;
     color: #ffff;
     margin-bottom: 10px;
     padding: 15px 0px !important;
@@ -6192,7 +6192,7 @@ h2{
     text-align: center;
     line-height: 32px;
     box-shadow: 0 3px 6px rgb(0 0 0 / 16%);
-    background: #f6433c;
+    background: #ff6600;
     color: #fff;
     font-size: 20px;
     -webkit-transition: all .3s ease 0s;
@@ -6270,7 +6270,7 @@ h2{
     transition: 0.8s all;
     }
     .inquiery-icon {
-    background: #f6433c !important;
+    background: #ff6600 !important;
     color: #fff !important;
     }
     .sticklist ul.open li.whataspp-icon.none-li span.btn-text,
@@ -6316,7 +6316,7 @@ h2{
     color: #fff;
     }
     .download-pdf {
-    background: #f6433c !important;
+    background: #ff6600 !important;
     color: #fff !important;
     border: 0px solid transparent !important;
     }
@@ -6493,7 +6493,7 @@ h2{
     }
     .has-error label {
     padding-top: 0;
-    color: #f6433c;
+    color: #ff6600;
     font-size: 12px;
     font-weight: 600;
     }
@@ -6763,7 +6763,7 @@ border-radius: 0px;
 
 .semple-sec .blog-btn::after {
     content: '';
-    background:#f6433c;
+    background:#ff6600;
     height:45px;
     width: 0;
     position: absolute;

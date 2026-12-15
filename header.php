@@ -37,19 +37,17 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
         <!-- RIGHT SOCIAL MEDIA -->
         <div class="top-social">
 
-            <a href="#" target="_blank" aria-label="Facebook">
+            <a href="https://www.facebook.com/ieja.racks/about" target="_blank" aria-label="Facebook">
                 <i class="fab fa-facebook-f"></i>
             </a>
 
-            <a href="#" target="_blank" aria-label="Instagram">
+            <a href="https://www.instagram.com/iejaracks_and_interior/" target="_blank" aria-label="Instagram">
                 <i class="fab fa-instagram"></i>
             </a>
 
-            <a href="#" target="_blank" aria-label="LinkedIn">
-                <i class="fab fa-linkedin-in"></i>
-            </a>
+          
 
-            <a href="#" target="_blank" aria-label="YouTube">
+            <a href="youtube.com/@iejaracks3907?si=RO3j9g9FKS43ERRJ" target="_blank" aria-label="YouTube">
                 <i class="fab fa-youtube"></i>
             </a>
 
@@ -64,7 +62,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
 /* MAIN HEADER */
 .top-header {
     width: 100%;
-    background: #080c70;
+    background:#ff6600;
     color: #ffffff;
     padding: 8px 0;
     font-size: 12px;
@@ -144,7 +142,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
 }
 
 .top-social a:hover {
-    background: #ed145b;
+    background: #ff6600;
     color: #ffffff;
     transform: translateY(-2px);
 }
@@ -327,7 +325,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
 }
 
 .floating-contact .call-btn {
-    background: #e60000 !important;
+    background: #ff6600!important;
     color: #fff !important;
 }
 
@@ -371,68 +369,239 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
                       <a href="about-company.php">About Company</a>
                    </li>
 
-                   <li>
-                      <a href="products.php">
-                         Products <i class="fas fa-chevron-down"></i>
-                      </a>
+                   
+<li class="products-menu">
+  <a href="products.php">
+    Products <i class="fas fa-chevron-down"></i>
+  </a>
 
-                      <div class="sub-menu">
-                         <ul>
+  
+<div class="sub-menu">
+  <ul>
 
-                            <li>
-                               <a href="wall-display-rack.php">
-                                  Wall Display Rack
-                               </a>
-                            </li>
+    <!-- 1. SUPERMARKET DISPLAY RACKS -->
+    <li class="has-submenu">
+      <a href="#">Supermarket Display Racks</a>
+      <ul class="nested-menu">
 
-                            <li>
-                               <a href="center-display-rack.php">
-                                  Center Display Rack
-                               </a>
-                            </li>
+        <li class="has-submenu">
+          <a href="grocery-display-racks.php">Grocery Display Racks</a>
+          <ul class="nested-menu">
+            <li><a href="wall-display-rack.php">Wall Display Racks (6 Ft, 7 Ft, 8 Ft)</a></li>
+            <li><a href="center-display-rack.php">Center Racks</a></li>
+            <li><a href="end-cap-racks.php">End Cap Racks / Gondola Racks</a></li>
+          </ul>
+        </li>
 
-                            <li>
-                               <a href="end-cap-racks.php">
-                                  End Cap Racks
-                               </a>
-                            </li>
+        <li><a href="modern-kirana-store-racks.php">Modern Kirana Store Racks</a></li>
+        <li><a href="wall-mount-channel-racks.php">Wall Mount Channel Racks</a></li>
+        <li><a href="vegetable-fruits-rack.php">Fruits & Vegetable Racks</a></li>
+        <li><a href="garments-racks.php">Garments Racks</a></li>
+        <li><a href="footwear-racks.php">Footwear Racks</a></li>
+        <li><a href="slotted-angle-rack.php">Slotted Angle Racks</a></li>
 
-                            <li>
-                               <a href="vegetable-fruits-rack.php">
-                                  Vegetable & Fruits Rack
-                               </a>
-                            </li>
+      </ul>
+    </li>
 
-                            <li>
-                               <a href="cash-billing-counter.php">
-                                  Cash / Billing Counter
-                               </a>
-                            </li>
+    <!-- 2. STORAGE & WAREHOUSE RACKS -->
+    <li class="has-submenu">
+      <a href="#">Storage & Warehouse Racks</a>
+      <ul class="nested-menu">
+        <li><a href="dark-store-racks.php">Dark Store Racks</a></li>
+        <li><a href="heavy-duty-racks.php">Heavy Duty Racks</a></li>
+      </ul>
+    </li>
 
-                            <li>
-                               <a href="slotted-angle-rack.php">
-                                  Slotted Angle Rack
-                               </a>
-                            </li>
+    <!-- 3. SUPERMARKET DISPLAY STORE ACCESSORIES -->
+    <li class="has-submenu">
+      <a href="#">Supermarket Display Store Accessories</a>
+      <ul class="nested-menu">
+        <li><a href="shopping-basket.php">Shopping Basket</a></li>
+        <li><a href="shopping-trolley.php">Shopping Trolley</a></li>
+        <li><a href="cash-counters.php">Cash Counters</a></li>
+        <li><a href="broom-stand.php">Broom Stand</a></li>
+        <li><a href="plastic-pallet.php">Plastic Pallet</a></li>
+        <li><a href="plastic-crates.php">Plastic Crates</a></li>
+        <li><a href="plastic-bins.php">Plastic Bins</a></li>
+        <li><a href="hook-hanging-racks.php">Hook and Hanging Racks</a></li>
+      </ul>
+    </li>
 
-                            <li>
-                               <a href="ss-shopping-trolley.php">
-                                  SS Shopping Trolley
-                               </a>
-                            </li>
+    <!-- 4. ALMIRAH, STORAGE CABINETS & SHOE RACKS -->
+    <li class="has-submenu">
+      <a href="#">Almirah, Storage Cabinets & Shoe Racks</a>
+      <ul class="nested-menu">
 
-                            <li>
-                               <a href="plastic-basket.php">
-                                  Plastic Basket
-                                   
-                               </a>
-                            </li>
+        <li class="has-submenu">
+          <a href="home-almirah.php">Home Almirah</a>
+          <ul class="nested-menu">
+            <li><a href="2-door-almirah-36.php">2 Door Almirah 36"</a></li>
+            <li><a href="2-door-almirah-42.php">2 Door Almirah 42"</a></li>
+            <li><a href="3-door-almirah-48.php">3 Door Almirah 48"</a></li>
+          </ul>
+        </li>
 
-                             
+        <li class="has-submenu">
+          <a href="storage-cabinets.php">Storage Cabinets</a>
+          <ul class="nested-menu">
+            <li><a href="acline-2-door-almirah.php">Acline 2 Door Almirah</a></li>
+            <li><a href="wardrobe.php">Wardrobe</a></li>
+          </ul>
+        </li>
 
-                         </ul>
-                      </div>
-                   </li>
+        <li class="has-submenu">
+          <a href="shoe-racks.php">Shoe Racks</a>
+          <ul class="nested-menu">
+            <li><a href="3-door-shoe-rack.php">3 Door Shoe Rack</a></li>
+            <li><a href="4-door-shoe-rack.php">4 Door Shoe Rack</a></li>
+            <li><a href="5-door-shoe-rack.php">5 Door Shoe Rack</a></li>
+          </ul>
+        </li>
+
+      </ul>
+    </li>
+
+    <!-- 5. CABLE MANAGEMENT SYSTEM -->
+    <li class="has-submenu">
+      <a href="#">Cable Management System</a>
+      <ul class="nested-menu">
+
+        <li class="has-submenu">
+          <a href="cable-trays.php">Cable Trays</a>
+          <ul class="nested-menu">
+            <li><a href="perforated-cable-trays.php">Perforated Cable Trays</a></li>
+            <li><a href="ladder-type-cable-trays.php">Ladder Type Cable Trays</a></li>
+            <li><a href="raceway-type-cable-trays.php">Raceway Type Cable Trays</a></li>
+            <li><a href="c-channel.php">C Channel</a></li>
+            <li><a href="thread-rod.php">Thread Rod</a></li>
+            <li><a href="gi-earthing-patti.php">GI Earthing Patti</a></li>
+          </ul>
+        </li>
+
+      </ul>
+    </li>
+
+    <!-- 6. OFFICE FURNITURE -->
+    <li class="has-submenu">
+      <a href="#">Office Furniture</a>
+      <ul class="nested-menu">
+        <li><a href="office-almirah.php">Office Almirah</a></li>
+        <li><a href="glass-door-almirah.php">Glass Door Almirah</a></li>
+        <li><a href="book-shelf.php">Book Shelf</a></li>
+        <li><a href="file-cabinet.php">File Cabinet</a></li>
+        <li><a href="office-table.php">Office Table</a></li>
+        <li><a href="seating-chair.php">Seating Chair</a></li>
+        <li><a href="visitor-waiting-chair.php">3 Seater Visitor Waiting Area Chair</a></li>
+      </ul>
+    </li>
+
+    <!-- 7. SCHOOL FURNITURE -->
+    <li class="has-submenu">
+      <a href="#">School Furniture</a>
+      <ul class="nested-menu">
+        <li><a href="class-room-desks.php">Class Room Desks</a></li>
+        <li><a href="class-room-chairs.php">Class Room Chairs</a></li>
+        <li><a href="faculty-furniture.php">Faculty Furniture</a></li>
+        <li><a href="library-racks.php">Library Racks</a></li>
+        <li><a href="public-seating-chair.php">Public Seating Chair</a></li>
+        <li><a href="laboratory-furniture.php">Laboratory Furniture</a></li>
+      </ul>
+    </li>
+
+    <!-- 8. MOBILE COMPACTOR -->
+    <li>
+      <a href="mobile-compactor.php">Mobile Compactor</a>
+    </li>
+
+    <!-- 9. MANNEQUIN / DUMMY -->
+    <li class="has-submenu">
+      <a href="#">Mannequin / Dummy</a>
+      <ul class="nested-menu">
+
+        <li class="has-submenu">
+          <a href="#">Female Mannequin</a>
+          <ul class="nested-menu">
+            <li><a href="female-mannequin-half-body.php">Half Body</a></li>
+            <li><a href="female-mannequin-full-body.php">Full Body</a></li>
+          </ul>
+        </li>
+
+        <li class="has-submenu">
+          <a href="#">Male Mannequin</a>
+          <ul class="nested-menu">
+            <li><a href="male-mannequin-half-body.php">Half Body</a></li>
+            <li><a href="male-mannequin-full-body.php">Full Body</a></li>
+          </ul>
+        </li>
+
+      </ul>
+    </li>
+
+  </ul>
+</div>
+
+</li>
+<style>
+/* Main dropdown */
+.products-menu {
+    position: relative;
+}
+
+.products-menu > .sub-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 280px;
+    background: #fff;
+    z-index: 9999;
+}
+
+/* Show on Products hover */
+.products-menu:hover > .sub-menu {
+    display: block;
+}
+
+/* Category items */
+.products-menu .sub-menu > ul > li {
+    position: relative;
+    width: 100%;
+}
+
+/* Category links */
+.products-menu .has-submenu > a {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Hide ALL nested menus by default */
+.products-menu .nested-menu {
+    display: none !important;
+    position: absolute;
+    top: 0;
+    left: 100%;
+    width: 270px;
+    background: #fff;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    z-index: 10000;
+}
+
+/* Show ONLY hovered category submenu */
+.products-menu .sub-menu > ul > .has-submenu:hover > .nested-menu {
+    display: block !important;
+}
+
+/* Right arrow */
+.products-menu .has-submenu > a i {
+    font-size: 12px;
+    transition: 0.2s;
+}
+
+.products-menu .has-submenu:hover > a i {
+    color: #ff6900;
+}
+</style>
 
           
 
@@ -490,66 +659,68 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
              </li>
 
              <!-- Products -->
-             <li>
-                <a href="products.php">
-                   Products
-                   <i class="fas fa-chevron-down"></i>
-                </a>
+             
+<!-- MOBILE PRODUCTS MENU -->
 
-                <div class="sub-menu">
-                   <ul>
+<li class="mobile-products">
+    <a href="products.php">Products</a>
 
-                      <li>
-                         <a href="wall-display-rack.php">
-                            Wall Display Rack
-                         </a>
-                      </li>
+    <ul>
+        <li>
+            <a href="#">Supermarket Display Racks</a>
+            <ul>
+                <li><a href="grocery-display-racks.php">Grocery Display Racks</a></li>
+                <li><a href="wall-display-rack.php">Wall Display Racks</a></li>
+                <li><a href="center-display-rack.php">Center Racks</a></li>
+                <li><a href="end-cap-racks.php">End Cap Racks</a></li>
+                <li><a href="modern-kirana-store-racks.php">Modern Kirana Store Racks</a></li>
+                <li><a href="wall-mount-channel-racks.php">Wall Mount Channel Racks</a></li>
+                <li><a href="vegetable-fruits-rack.php">Fruits & Vegetables Racks</a></li>
+                <li><a href="garments-racks.php">Garments Racks</a></li>
+                <li><a href="footwear-racks.php">Footwear Racks</a></li>
+                <li><a href="slotted-angle-rack.php">Slotted Angle Racks</a></li>
+            </ul>
+        </li>
 
-                      <li>
-                         <a href="center-display-rack.php">
-                            Center Display Rack
-                         </a>
-                      </li>
+        <li>
+            <a href="#">Storage & Warehouse Racks</a>
+            <ul>
+                <li><a href="dark-store-racks.php">Dark Store Racks</a></li>
+                <li><a href="heavy-duty-racks.php">Heavy Duty Racks</a></li>
+            </ul>
+        </li>
 
-                      <li>
-                         <a href="end-cap-racks.php">
-                            End Cap Racks
-                         </a>
-                      </li>
+        <li>
+            <a href="#">Office Furniture</a>
+            <ul>
+                <li><a href="office-almirah.php">Office Almirah</a></li>
+                <li><a href="glass-door-almirah.php">Glass Door Almirah</a></li>
+                <li><a href="book-shelf.php">Book Shelf</a></li>
+                <li><a href="file-cabinet.php">File Cabinet</a></li>
+                <li><a href="office-table.php">Office Table</a></li>
+                <li><a href="seating-chair.php">Seating Chair</a></li>
+                <li><a href="visitor-waiting-chair.php">3 Seater Visitor Waiting Chair</a></li>
+                <li><a href="class-room-desks.php">Class Room Desks</a></li>
+            </ul>
+        </li>
 
-                      <li>
-                         <a href="vegetable-fruits-rack.php">
-                            Vegetable & Fruits Racks
-                         </a>
-                      </li>
+        <li>
+            <a href="#">Supermarket Display Store Accessories</a>
+            <ul>
+                <li><a href="shopping-basket.php">Shopping Basket</a></li>
+                <li><a href="ss-shopping-trolley.php">Shopping Trolley</a></li>
+                <li><a href="cash-billing-counter.php">Cash Counters</a></li>
+                <li><a href="broom-stand.php">Broom Stand</a></li>
+                <li><a href="plastic-pallet.php">Plastic Pallet</a></li>
+                <li><a href="plastic-crates.php">Plastic Crates</a></li>
+                <li><a href="plastic-bins.php">Plastic Bins</a></li>
+            </ul>
+        </li>
+    </ul>
+</li>
 
-                      <li>
-                         <a href="cash-billing-counter.php">
-                            Cash / Billing Counter
-                         </a>
-                      </li>
+<!-- END MOBILE PRODUCTS MENU -->
 
-                      <li>
-                         <a href="slotted-angle-rack.php">
-                            Slotted Angle Rack
-                         </a>
-                      </li>
-
-                      <li>
-                         <a href="ss-shopping-trolley.php">
-                            SS Shopping Trolley
-                         </a>
-                      </li>
-
-                      <li>
-                         <a href="plastic-basket.php">Plastic Basket</a>
-                      </li>
-
-                      
-
-                   </ul>
-                </div>
-             </li>
 
              <li>
                 <a href="blog.php">Blogs</a>
@@ -583,12 +754,18 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
 
 
 
- <style>  .hero-banner {
+ <style>  
+ 
+ 
+ 
+ 
+ 
+ .hero-banner {
          position: relative;
          width: 100%;
-         min-height: 620px;
+         min-height:341px;
 
-         background-image: url("assets/images/5.jpg");
+         background-image: url("assets/images/video-bg.png");
          background-size: cover;
          background-position: center center;
          background-repeat: no-repeat;
@@ -642,7 +819,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
 
          padding: 17px 38px;
 
-         background: #f21b0c;
+         background: #ff6600;
          color: #fff;
 
          text-decoration: none;
@@ -655,7 +832,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
       }
 
       .hero-btn:hover {
-         background: #d91408;
+         background: #ff6600;
          color: #fff;
       }
 
@@ -744,7 +921,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
 }
 
 .call-btn {
-    background: linear-gradient(135deg, #e60000, #b90000);
+    background: linear-gradient(135deg, #ff6600, #ff6600);
 }
 
 .whatsapp-btn {
@@ -824,12 +1001,12 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
       <ul class="">
 
        <div class="floating-contact">
-    <a href="tel:+919872372261" class="float-btn call-btn">
+    <a href="tel:+916396576430" class="float-btn call-btn">
         <i class="fa fa-phone"></i>
         <span>Call Now</span>
     </a>
 
- <a href="https://wa.me/919872372261"
+ <a href="https://wa.me/916396576430"
    class="float-btn whatsapp-btn" target="_blank">
     <i class="fa-brands fa-whatsapp"></i>
     <span>WhatsApp</span>
@@ -842,6 +1019,8 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
 
    <!-- Button trigger modal -->
    <!-- jquery js -->
+    <script src="assets/js/jquery.meanmenu.js"></script>
+<script src="assets/js/theme.js"></script>
    <script src="assets/js/vendor/jquery-3.6.2.min.js"></script>
    <script src="assets/js/popper.min.js"></script>
    <!-- bootstrap js -->
