@@ -58,9 +58,7 @@
 
             <h1>End Cap Racks</h1>
 
-            <a href="contact.php" class="hero-btn">
-                KNOW MORE
-            </a>
+           
         </div>
     </section>
 

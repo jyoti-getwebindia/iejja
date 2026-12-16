@@ -58,9 +58,7 @@
 
             <h1>Vegetable & Fruits Rack</h1>
 
-            <a href="contact.php" class="hero-btn">
-                KNOW MORE
-            </a>
+         
         </div>
     </section>
 

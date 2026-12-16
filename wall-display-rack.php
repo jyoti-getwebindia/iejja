@@ -66,9 +66,7 @@
 
             <h1>Wall Display Rack </h1>
 
-            <a href="contact.php" class="hero-btn">
-                KNOW MORE
-            </a>
+      
         </div>
     </section>
 

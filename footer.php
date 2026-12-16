@@ -378,7 +378,7 @@
             width: 8px;
             height: 8px;
             flex-shrink: 0;
-            background: #e4a52e;
+            background: #ff6600;
             border-radius: 50%;
         }
 
@@ -443,7 +443,7 @@
             height: 70px;
             top: -18px;
             left: -18px;
-            border: 2px solid #e4a52e;
+            border: 2px solid #ff6600;
             opacity: 0.6;
         }
 
@@ -452,7 +452,7 @@
             height: 35px;
             top: 30px;
             right: -5px;
-            background: #e4a52e;
+            background: #ff6600;
             opacity: 0.16;
         }
 
@@ -467,7 +467,7 @@
             align-items: center;
             gap: 10px;
             margin-bottom: 18px;
-            color: #b77a13;
+            color: #ff6600;
             font-size: 11px;
             font-weight: 700;
             letter-spacing: 1.8px;
@@ -477,7 +477,7 @@
             display: inline-block;
             width: 28px;
             height: 2px;
-            background: #e4a52e;
+            background: #ff6600;
         }
 
         .wdrx-heading {
@@ -492,7 +492,7 @@
         .wdrx-heading>span {
             display: block;
             margin-top: 12px;
-            color: #b77a13;
+            color: #ff6600;
             font-size: clamp(17px, 2vw, 22px);
             font-weight: 600;
             letter-spacing: 0;
@@ -544,7 +544,7 @@
             background: #ffffff;
             border: 1px solid #dfe4ed;
             border-radius: 8px;
-            color: #b77a13;
+            color: #ff6600;
             font-size: 12px;
             font-weight: 800;
         }
@@ -597,7 +597,7 @@
             justify-content: center;
             width: 29px;
             height: 29px;
-            background: #e4a52e;
+            background: #ff6600;
             border-radius: 4px;
             color: #172c59;
             font-size: 19px;
@@ -605,8 +605,8 @@
         }
 
         .wdrx-button:hover {
-            background: #e4a52e;
-            border-color: #e4a52e;
+            background: #ff6600;
+            border-color: #ff6600;
             color: #172c59 !important;
         }
 

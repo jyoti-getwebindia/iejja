@@ -763,9 +763,9 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
  .hero-banner {
          position: relative;
          width: 100%;
-         min-height:341px;
+         min-height:241px;
 
-         background-image: url("assets/images/video-bg.png");
+         /* background-image: url("assets/images/video-bg.png"); */
          background-size: cover;
          background-position: center center;
          background-repeat: no-repeat;
@@ -781,7 +781,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
       .hero-overlay {
          position: absolute;
          inset: 0;
-         background: rgba(0, 0, 0, 0.58);
+         background: #264d73;
          z-index: 1;
       }
 
@@ -866,7 +866,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
          }
 
          .hero-overlay {
-            background: rgba(0, 0, 0, 0.60);
+            background:#264d73;
          }
 
          .hero-content {
@@ -995,10 +995,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
          return true;
       }
    </script>
-   <div class="sticklist vibrate-3">
-      <input type="hidden" id="ismobile" value="0">
 
-      <ul class="">
 
        <div class="floating-contact">
     <a href="tel:+916396576430" class="float-btn call-btn">
@@ -1050,14 +1047,9 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
    <script src="assets/js/jquery.barfiller.js"></script>
    <!-- jquery js -->
    <!-- theme js -->
-   <script src="assets/js/theme.js"></script>
+  
 
-   <script>
-      window.addEventListener('load', function() {
-         var myModal = new bootstrap.Modal(document.getElementById('exampleModal'));
-         myModal.show();
-      });
-   </script>
+ 
    <!-- /Javascript -->
 </body>
 

@@ -58,9 +58,6 @@
 
             <h1>Cash / Billing Counter</h1>
 
-            <a href="contact.php" class="hero-btn">
-                KNOW MORE
-            </a>
         </div>
     </section>
 

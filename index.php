@@ -276,10 +276,10 @@
 
 <div class="slider-container">
   <div class="slider-wrapper">
-    <img src="assets/images/2.jpg" alt="Slide 1">
-    <img src="assets/images/5.jpg" alt="Slide 2">
+    <img src="assets/images/3.jpg" alt="Slide 1">
     <img src="assets/images/4.jpg" alt="Slide 2">
-     <img src="assets/images/3.jpg" alt="Slide 2">
+    <img src="assets/images/5.jpg" alt="Slide 2">
+     <img src="assets/images/2.jpg" alt="Slide 2">
   </div>
 
   <button class="slider-button prev">&#10094;</button>

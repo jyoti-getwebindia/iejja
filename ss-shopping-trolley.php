@@ -58,9 +58,7 @@
 
             <h1>SS Shopping Trolley</h1>
 
-            <a href="contact.php" class="hero-btn">
-                KNOW MORE
-            </a>
+         
         </div>
     </section>
 
