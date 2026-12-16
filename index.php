@@ -135,14 +135,151 @@
       padding: 6px;
     }
   }
+
+
+
+
+
+
+
+
+
+  .about-section {
+    padding: 75px 0;
+    background: #fff;
+    overflow: hidden;
+}
+
+.about-image-box {
+    position: relative;
+    padding: 15px 20px 15px 25px;
+    margin-right: 15px;
+}
+
+.about-image-frame {
+    position: absolute;
+    top: -10px;
+    left: 5px;
+    width: 85%;
+    height: 100%;
+    border: 12px solid #062f55;
+    border-radius: 22px;
+}
+
+.about-image-box img {
+    position: relative;
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 15px;
+    display: block;
+}
+
+.about-content {
+    padding: 15px 10px 15px 25px;
+}
+
+.about-content h4 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #172b3d;
+    margin-bottom: 15px;
+}
+
+.about-content p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #666;
+    text-align: justify;
+    margin-bottom: 15px;
+}
+
+.about-content strong {
+    color: #222;
+}
+
+.about-stats {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #eee;
+    margin-top: 30px;
+    padding-top: 25px;
+    gap: 15px;
+}
+
+.stat-box h2 {
+    font-size: 30px;
+    font-weight: 800;
+    color: #062f55;
+    margin-bottom: 5px;
+}
+
+.stat-box span {
+    color: #888;
+    font-size: 14px;
+}
+
+.about-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 28px;
+    background: #080b72;
+    color: #fff;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.about-btn:hover {
+    background: #ff6600;
+    color: #fff;
+}
+
+/* Mobile Responsive */
+@media (max-width: 767px) {
+
+    .about-section {
+        padding: 45px 0;
+    }
+
+    .about-image-box {
+        margin: 0 0 30px;
+        padding: 12px;
+    }
+
+    .about-image-box img {
+        height: 280px;
+    }
+
+    .about-content {
+        padding: 10px 5px;
+    }
+
+    .about-content h4 {
+        font-size: 26px;
+    }
+
+    .about-content p {
+        font-size: 14px;
+    }
+
+    .stat-box h2 {
+        font-size: 21px;
+    }
+
+    .stat-box span {
+        font-size: 12px;
+    }
+}
 </style>
 
 <div class="slider-container">
   <div class="slider-wrapper">
     <img src="assets/images/2.jpg" alt="Slide 1">
-    <img src="assets/images/3.jpg" alt="Slide 2">
+    <img src="assets/images/5.jpg" alt="Slide 2">
     <img src="assets/images/4.jpg" alt="Slide 2">
-     <img src="assets/images/5.jpg" alt="Slide 2">
+     <img src="assets/images/3.jpg" alt="Slide 2">
   </div>
 
   <button class="slider-button prev">&#10094;</button>
@@ -215,67 +352,74 @@
    <!--==================================================-->
    <!-- Start Euildint About Area -->
    <!--==================================================-->
-   <div class="about-area">
-      <div class="container">
-         <div class="row align-items-center">
+   <section class="about-section">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <!-- Left Image -->
             <div class="col-lg-6 col-md-12">
-               <div class="about-thumb text-center">
-                  <img src="assets/images/about-2.png" alt="">
-               </div>
+                <div class="about-image-box">
+                    <div class="about-image-frame"></div>
+                    <img src="assets/images/6.jpg" alt="IEJA Racks & Interior">
+                </div>
             </div>
+
+            <!-- Right Content -->
             <div class="col-lg-6 col-md-12">
-               <div class="section-title">
-                  <div class="section-main-title about">
-                     <h2>IEJA Racks & Interior</h2>
-                  </div>
-               </div>
-               <div class="about-content">
-                  <div class="about-discribtion">
+                <div class="about-content">
 
-                     <strong>Smart Retail Solutions for Modern Businesses</strong>
+                    <h4>About IEJA Racks & Interior</h4>
 
-                     <p>
+                    <p>
                         <strong>IEJA Racks & Interior</strong> is a leading
-                        manufacturer of a wide range of display
-                        racks, heavy duty racks, slotted angle racks
-                        cash counter, wide range of Almira’s etc., in
-                        Uttarakhand Since 2018.
-                        Our products are designed by using latest
-                        technology under the guidance of skilled
-                        labourer and engineers.
+                        manufacturer and supplier of retail and industrial
+                        storage solutions in Uttarakhand. Since 2018, we have
+                        been providing quality products with modern designs
+                        and reliable services.
+                    </p>
 
-                     </p>
+                    <p>
+                        Our product range includes <strong>Display Racks,
+                        Supermarket Racks, Vegetable Racks, Heavy Duty Racks,
+                        Slotted Angle Racks, Storage Racks, Shopping Trolleys,
+                        Baskets, Plastic Crates, Display Stands, Counters
+                        and Retail Fixtures.</strong>
+                    </p>
 
-                     <p>
-                        Our product range includes
-                        <strong>Display Racks, Supermarket Racks, Vegetable Racks,
-                           Storage Racks, Shopping Trolleys, Baskets, Plastic Crates,
-                           Display Stands, Counters and Retail Fixtures.</strong>
-                        We focus on practical designs that help businesses make better
-                        use of their available space while creating an attractive
-                        shopping environment.
-                     </p>
+                    <p>
+                        We focus on quality, durability, functional design
+                        and customer satisfaction. Our solutions help
+                        businesses make better use of available space.
+                    </p>
 
-                     <p>
-                        With a focus on <strong>quality, durability, functional design,
-                           and reliable service</strong>, IEJA Industries delivers retail
-                        solutions that are built to support the everyday requirements
-                        of modern businesses.
-                     </p>
+                    <!-- Statistics -->
+                    <div class="about-stats">
+                        <div class="stat-box">
+                            <h2>Since 2018</h2>
+                            <span>Our Journey</span>
+                        </div>
 
-                  </div>
+                        <div class="stat-box">
+                            <h2>Wide</h2>
+                            <span>Product Range</span>
+                        </div>
 
-                  <div class="eulding-btn about">
-                     <a href="contact.php">
-                        Enquire Now
-                        <i class="bi bi-arrow-up-right-circle-fill"></i>
-                     </a>
-                  </div>
-               </div>
+                        <div class="stat-box">
+                            <h2>100%</h2>
+                            <span>Quality Focus</span>
+                        </div>
+                    </div>
+
+                    <a href="contact.php" class="about-btn">
+                        Enquire Now ↗
+                    </a>
+
+                </div>
             </div>
-         </div>
-      </div>
-   </div>
+
+        </div>
+    </div>
+</section>
    <!--==================================================-->
    <!-- End Euildint About Area -->
    <!--==================================================-->
@@ -529,459 +673,634 @@
       </div>
    </div>
  
-<section class="ieja-section">
+<section class="ieja-timeline">
+    <div class="container">
 
-  <div class="heading">
-    <small>SMART • STRONG • FUNCTIONAL</small>
-    <h1>Complete Display Solutions</h1>
-    <p>
-      Quality racks and retail display solutions designed for modern stores.
-    </p>
-  </div>
+        <h2 class="timeline-heading">
+            Why Choose <span>IEJA Racks & Interior?</span>
+        </h2>
 
-  <div class="cards">
+        <div class="timeline-wrapper">
 
-    <!-- Category 1 -->
-    <div class="card">
-      <div class="ieja-rack-icon">▤</div>
-      <h2>Supermarket Display Racks</h2>
-      <ul>
-        <li>Grocery Display Racks</li>
-        <li>Wall Display Racks (6 Ft, 7 Ft, 8 Ft)</li>
-        <li>Center Racks</li>
-        <li>End Cap Racks / Gondola Racks</li>
-        <li>Modern Kirana Store Racks</li>
-        <li>Wall Mount Channel Racks</li>
-        <li>Fruits & Vegetables Racks</li>
-        <li>Garments Racks</li>
-        <li>Footwear Racks</li>
-        <li>Slotted Angle Racks</li>
-      </ul>
+            <div class="timeline-item">
+                <div class="timeline-number">1</div>
+                <div class="timeline-card">
+                    <h4>Quality Products</h4>
+                    <p>Premium quality racks and retail storage solutions.</p>
+                    <ul>
+                        <li>Strong & Durable Material</li>
+                        <li>Modern Designs</li>
+                        <li>Long Lasting Performance</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-number">2</div>
+                <div class="timeline-card">
+                    <h4>Wide Product Range</h4>
+                    <p>Complete storage and retail display solutions.</p>
+                    <ul>
+                        <li>Display & Supermarket Racks</li>
+                        <li>Heavy Duty & Storage Racks</li>
+                        <li>Trolleys, Baskets & Crates</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-number">3</div>
+                <div class="timeline-card">
+                    <h4>Custom Solutions</h4>
+                    <p>Products designed according to business requirements.</p>
+                    <ul>
+                        <li>Customized Rack Designs</li>
+                        <li>Space Efficient Solutions</li>
+                        <li>Multiple Size Options</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-number">4</div>
+                <div class="timeline-card">
+                    <h4>Customer Satisfaction</h4>
+                    <p>Focused on quality, reliability and customer needs.</p>
+                    <ul>
+                        <li>Professional Support</li>
+                        <li>Reliable Service</li>
+                        <li>Quality Assurance</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-number">5</div>
+                <div class="timeline-card">
+                    <h4>Complete Retail Solutions</h4>
+                    <p>One destination for retail and industrial fixtures.</p>
+                    <ul>
+                        <li>Retail Store Fixtures</li>
+                        <li>Industrial Storage Systems</li>
+                        <li>Multiple Business Solutions</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
     </div>
-
-    <!-- Category 2 -->
-    
-<!-- Category 2 -->
-<div class="card">
-  <div class="ieja-rack-icon">⚙</div>
-  <h2>Storage & Warehouse Racks</h2>
-  <ul>
-    <li>Dark Store Racks (All 10 Min Delivery)</li>
-    <li>Heavy Duty Racks</li>
-  </ul>
-
-  <h2>Office Furniture</h2>
-  <ul>
-    <li>Office Almirah</li>
-    <li>Glass Door Almirah</li>
-    <li>Book Shelf</li>
-    <li>File Cabinet</li>
-    <li>Office Table</li>
-    <li>Seating Chair</li>
-    <li>3 Seater Visitor Waiting Area Chair</li>
-    <li>Class Room Desks</li>
-  </ul>
-</div>
-
-
-    <!-- Category 3 -->
-    <div class="card">
-      <div class="ieja-rack-icon">🛒</div>
-      <h2>Supermarket Display Store Accessories</h2>
-      <ul>
-        <li>Shopping Basket</li>
-        <li>Shopping Trolley</li>
-        <li>Cash Counters</li>
-        <li>Broom Stand</li>
-        <li>Plastic Pallet</li>
-        <li>Plastic Crates</li>
-        <li>Plastic Bins</li>
-      </ul>
-    </div>
-
-  </div>
-
 </section>
 
+<style>.ieja-timeline {
+    padding: 65px 0;
+    background: #f7f8fa;
+    overflow: hidden;
+}
+
+.timeline-heading {
+    text-align: center;
+    font-size: 34px;
+    font-weight: 700;
+    color: #ff6600;
+    margin-bottom: 65px;
+}
+
+.timeline-heading span {
+    color: #06345c;
+}
+
+.timeline-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    gap: 20px;
+}
+
+.timeline-wrapper::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 50%;
+    height: 3px;
+    background: #d9dce1;
+    z-index: 0;
+}
+
+.timeline-item {
+    width: 20%;
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.timeline-item:nth-child(even) {
+    flex-direction: column-reverse;
+}
+
+.timeline-number {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: #ff6600;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 3px solid #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+    flex-shrink: 0;
+}
+
+.timeline-card {
+    width: 100%;
+    min-height: 190px;
+    background: #fff;
+    padding: 20px 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.07);
+    margin: 15px 0;
+    transition: 0.3s;
+}
+
+.timeline-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(0,0,0,0.12);
+}
+
+.timeline-card h4 {
+    font-size: 17px;
+    font-weight: 700;
+    color: #06345c;
+    margin-bottom: 10px;
+}
+
+.timeline-card p {
+    font-size: 13px;
+    color: #666;
+    line-height: 1.6;
+}
+
+.timeline-card ul {
+    padding-left: 17px;
+    margin-bottom: 0;
+}
+
+.timeline-card ul li {
+    font-size: 12px;
+    color: #444;
+    margin-bottom: 7px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 991px) {
+
+    .timeline-wrapper {
+        flex-direction: column;
+        gap: 15px;
+        align-items: stretch;
+    }
+
+    .timeline-wrapper::before {
+        left: 18px;
+        right: auto;
+        top: 0;
+        bottom: 0;
+        width: 3px;
+        height: auto;
+    }
+
+    .timeline-item,
+    .timeline-item:nth-child(even) {
+        width: 100%;
+        flex-direction: row;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .timeline-card {
+        margin: 0 0 15px;
+        min-height: auto;
+    }
+
+    .timeline-number {
+        position: relative;
+        flex-shrink: 0;
+        margin-top: 10px;
+    }
+
+    .timeline-heading {
+        font-size: 26px;
+        margin-bottom: 35px;
+    }
+}
+
+/* FAQ + QUOTE SECTION */
+
+.faq-quote-section {
+    padding: 75px 0;
+    background: #f7f8fa;
+}
+
+.faq-left {
+    padding-right: 25px;
+}
+
+.faq-left h5 {
+    color: #ff6600;
+    font-size: 24px;
+    font-weight: 800;
+    margin-bottom: 18px;
+}
+
+.faq-left h2 {
+    color: #062d50;
+    font-size: 35px;
+    font-weight: 800;
+    margin-bottom: 25px;
+}
+
+.faq-left h2 span {
+    color: #ff6600;
+}
+
+/* FAQ ACCORDION */
+
+.faq-left .accordion-item {
+    border: none;
+    margin-bottom: 13px;
+    border-radius: 9px !important;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+}
+
+.faq-left .accordion-button {
+    background: #fff;
+    color: #102d46;
+    font-size: 15px;
+    font-weight: 700;
+    padding: 20px;
+    box-shadow: none;
+}
+
+.faq-left .accordion-button:not(.collapsed) {
+    color: #ff6600;
+    background: #fff;
+}
+
+.faq-left .accordion-button::after {
+    background-size: 16px;
+}
+
+.faq-left .accordion-body {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #666;
+    padding: 5px 20px 20px;
+}
+
+/* QUICK QUOTE FORM */
+
+.quote-box {
+    background: #062746;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+}
+
+.quote-box h2 {
+    color: #fff;
+    font-size: 34px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.quote-box > p {
+    color: #c6d1dc;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+.quote-box input,
+.quote-box select,
+.quote-box textarea {
+    width: 100%;
+    background: #1c3c59;
+    border: 1px solid #49647d;
+    border-radius: 8px;
+    padding: 12px 17px;
+    color: #fff;
+    font-size: 14px;
+    margin-bottom: 15px;
+    outline: none;
+}
+
+.quote-box input::placeholder,
+.quote-box textarea::placeholder {
+    color: #bdc9d5;
+}
+
+.quote-box select {
+    color: #bdc9d5;
+}
+
+.quote-box select option {
+    color: #222;
+    background: #fff;
+}
+
+.quote-box input:focus,
+.quote-box select:focus,
+.quote-box textarea:focus {
+    border-color: #ff6600;
+}
+
+.quote-box textarea {
+    resize: vertical;
+}
 
+.quote-box button {
+    width: 100%;
+    background: #ff6600;
+    border: none;
+    border-radius: 8px;
+    padding: 16px;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 800;
+    margin-top: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
 
-   <style>
-      * {
-         box-sizing: border-box;
-      }
-
-      .ieja-section {
-         padding: 45px 6%;
-         background: #fff;
-         font-family: Arial, sans-serif;
-         color: #17264d;
-      }
-
-      /* Heading */
-
-      .heading {
-         text-align: center;
-         margin-bottom: 35px;
-      }
-
-      .heading small {
-         font-size: 13px;
-         letter-spacing: 3px;
-         color: #e31e25;
-         font-weight: bold;
-      }
-
-      .heading h1 {
-         margin: 10px 0;
-         font-size: 36px;
-      }
-
-      .heading p {
-         margin: 0;
-         color: #666;
-         font-size: 15px;
-      }
-
-
-      /* Cards */
-
-      .cards {
-         display: grid;
-         grid-template-columns: repeat(3, 1fr);
-         gap: 20px;
-      }
-
-      .card {
-         border: 1px solid #e2e2e2;
-         border-radius: 10px;
-         padding: 25px;
-         background: #fff;
-      }
-
-      /* UNIQUE IEJA ICON CLASS */
+.quote-box button:hover {
+    background: #e85c00;
+}
 
-      .ieja-rack-icon {
-         width: 50px;
-         height: 50px;
-         border-radius: 50%;
-         background: #17264d;
-         color: #fff;
-         display: flex;
-         align-items: center;
-         justify-content: center;
-         font-size: 23px;
-         margin-bottom: 18px;
-      }
+.quote-box button span {
+    margin-left: 8px;
+}
 
-      .card h2 {
-         font-size: 21px;
-         margin-bottom: 15px;
-      }
-
-      .card ul {
-         padding: 0;
-         margin: 0;
-         list-style: none;
-      }
-
-      .card li {
-         padding: 9px 0;
-         border-bottom: 1px solid #eee;
-         color: #555;
-         font-size: 14px;
-      }
-
-      .card li::before {
-         content: "›";
-         color: #e31e25;
-         font-weight: bold;
-         margin-right: 10px;
-      }
-
-
-      /* Mobile */
-
-      @media(max-width:700px) {
-
-         .cards {
-            grid-template-columns: 1fr;
-         }
-
-         .heading h1 {
-            font-size: 28px;
-         }
-
-      }
-   </style>
-   <section class="ieja-cta">
-
-      <div class="ieja-cta-content">
-
-         <h2>
-            Ready to Optimize Your<br>
-            Storage?
-         </h2>
-
-         <a href="tel:+916396576430" class="ieja-cta-btn">
-            GET IN TOUCH
-         </a>
-
-         <div class="ieja-phone">
-            OR Call Us: <a href="tel:+916396576430">+91 6396576430</a>
-         </div>
-
-      </div>
-
-   </section>
-
-
-   <style>
-      /* IEJA CTA SECTION */
-
-
-      .ieja-cta {
-         position: relative;
-         width: 100%;
-         height: 480px;
-         /* FIXED BANNER HEIGHT */
-         min-height: 480px;
-         max-height: 480px;
-
-         overflow: hidden;
-
-         background-image: url("assets/images/3.png");
-         background-size: cover;
-         background-position: center;
-         background-repeat: no-repeat;
-
-         display: flex;
-         align-items: center;
-      }
-
-
-      /* DARK RIGHT SIDE */
-
-      .ieja-cta::after {
-         content: "";
-         position: absolute;
-         top: 0;
-         right: 0;
-
-         width: 58%;
-         height: 100%;
-
-         background: rgba(20, 5, 8, 0.88);
-
-         clip-path: polygon(14% 0,
-               100% 0,
-               100% 100%,
-               0 100%);
-      }
-
-
-      /* CONTENT */
-
-      .ieja-cta-content {
-         position: relative;
-         z-index: 2;
-
-         margin-left: 50%;
-         padding-left: 8%;
-
-         color: #fff;
-      }
-
-
-      /* HEADING */
-
-      .ieja-cta-content h2 {
-         margin: 0 0 32px;
-
-         font-size: 44px;
-         line-height: 1.15;
-         font-weight: 700;
-
-         color: #fff;
-      }
-
-
-      /* BUTTON */
-
-      .ieja-cta-btn {
-         display: inline-block;
-
-         padding: 17px 38px;
-
-         background: #ef261c;
-         color: #fff;
-
-         text-decoration: none;
-
-         font-size: 15px;
-         font-weight: 700;
-
-         border-radius: 5px;
-
-         transition: .3s;
-      }
-
-      .ieja-cta-btn:hover {
-         background: #c91812;
-         transform: translateY(-2px);
-      }
-
-
-      /* PHONE */
-
-      .ieja-phone {
-         margin-top: 22px;
-
-         color: #fff;
-
-         font-size: 21px;
-         font-weight: 600;
-      }
-
-      .ieja-phone a {
-         color: #fff;
-         text-decoration: none;
-      }
-
-
-      /* MOBILE */
-
-      @media(max-width:768px) {
-
-         .ieja-cta {
-            min-height: 450px;
-         }
-
-         .ieja-cta::after {
-            width: 100%;
-
-            clip-path: none;
-
-            background: rgba(20, 5, 8, 0.78);
-         }
-
-         .ieja-cta-content {
-            margin-left: 0;
-            padding: 30px;
-         }
-
-         .ieja-cta-content h2 {
-            font-size: 32px;
-         }
-
-         .ieja-phone {
-            font-size: 17px;
-         }
-
-      }
-   </style>
-   <section class="why-us">
-      <div class="container">
-         <div class="row align-items-center">
-
-            <div class="col-lg-6">
-               <div class="why-us-text">
-
-                  <div class="section-main-title">
-                     <h2>Why Choose IEJA Racks & Interior?</h2>
-                  </div>
-
-                  <div class="about-list">
-                     <ul>
-
-                        <!-- 01 -->
-                        <li>
-                           <div class="why-icon">
-                              <i class="bi bi-check2-circle"></i>
-                              <h4>ISO-Certified Company</h4>
-                           </div>
-
-                           <p>
-                              IEJA Racks & Interior is an ISO-certified company
-                              focused on providing quality display and rack
-                              solutions for retail and commercial spaces.
-                           </p>
-                        </li>
-
-                        <!-- 02 -->
-                        <li>
-                           <div class="why-icon">
-                              <i class="bi bi-check2-circle"></i>
-                              <h4>Quality Assurance</h4>
-                           </div>
-
-                           <p>
-                              Quality assurance is an important part of our
-                              product offering. Our range includes display
-                              racks, heavy duty racks, slotted angle racks,
-                              vegetable racks, counters and other retail
-                              fixtures.
-                           </p>
-                        </li>
-
-                        <!-- 03 -->
-                        <li>
-                           <div class="why-icon">
-                              <i class="bi bi-check2-circle"></i>
-                              <h4>Customized Solutions</h4>
-                           </div>
-
-                           <p>
-                              We provide rack solutions in different sizes and
-                              configurations. Selected products are available
-                              in customized sizes according to the requirements
-                              of the customer and available space.
-                           </p>
-                        </li>
-
-                        <!-- 04 -->
-                        <li>
-                           <div class="why-icon">
-                              <i class="bi bi-check2-circle"></i>
-                              <h4>Skilled Team & Technology</h4>
-                           </div>
-
-                           <p>
-                              Our products are designed using the latest
-                              technology under the guidance of skilled
-                              labourers and engineers, with a focus on
-                              practical and functional rack solutions.
-                           </p>
-                        </li>
-
-                        <!-- 05 -->
-                        <li>
-                           <div class="why-icon">
-                              <i class="bi bi-check2-circle"></i>
-                              <h4>Delivery Assurance</h4>
-                           </div>
-
-                           <p>
-                              We focus on delivery assurance to provide a
-                              smooth experience from product selection to
-                              delivery of your retail and storage solutions.
-                           </p>
-                        </li>
-
-                     </ul>
-                  </div>
-
-               </div>
+/* RESPONSIVE */
+
+@media(max-width: 991px) {
+
+    .faq-quote-section {
+        padding: 45px 0;
+    }
+
+    .faq-left {
+        padding-right: 0;
+        margin-bottom: 35px;
+    }
+
+    .faq-left h2 {
+        font-size: 28px;
+    }
+
+    .quote-box {
+        padding: 30px 22px;
+    }
+
+    .quote-box h2 {
+        font-size: 28px;
+    }
+}
+
+@media(max-width: 576px) {
+
+    .faq-left h5 {
+        font-size: 20px;
+    }
+
+    .faq-left h2 {
+        font-size: 25px;
+    }
+
+    .faq-left .accordion-button {
+        font-size: 13px;
+        padding: 16px;
+    }
+
+    .quote-box {
+        padding: 25px 18px;
+        border-radius: 14px;
+    }
+
+    .quote-box h2 {
+        font-size: 25px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+</style>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   <section class="faq-quote-section">
+    <div class="container">
+        <div class="row align-items-center">
+
+            <!-- LEFT FAQ SECTION -->
+            <div class="col-lg-6 col-md-12">
+                <div class="faq-left">
+
+                    <h5>HAVE QUESTIONS?</h5>
+
+                    <h2>Expert Storage <span>Solutions</span></h2>
+
+                    <div class="accordion" id="iejaFaq">
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed"
+                                type="button" data-bs-toggle="collapse"
+                                data-bs-target="#faq1">
+                                    What products does IEJA Racks & Interior offer?
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse"
+                            data-bs-parent="#iejaFaq">
+                                <div class="accordion-body">
+                                    We offer Display Racks, Supermarket Racks,
+                                    Vegetable Racks, Heavy Duty Racks, Slotted
+                                    Angle Racks, Shopping Trolleys, Baskets,
+                                    Plastic Crates and Retail Fixtures.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed"
+                                type="button" data-bs-toggle="collapse"
+                                data-bs-target="#faq2">
+                                    Do you provide customized rack solutions?
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse"
+                            data-bs-parent="#iejaFaq">
+                                <div class="accordion-body">
+                                    Yes, we offer customized storage and display
+                                    solutions according to your business needs
+                                    and available space.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed"
+                                type="button" data-bs-toggle="collapse"
+                                data-bs-target="#faq3">
+                                    Are your racks suitable for heavy loads?
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse"
+                            data-bs-parent="#iejaFaq">
+                                <div class="accordion-body">
+                                    Our rack solutions are designed for different
+                                    storage requirements. Load capacity depends
+                                    on the rack design and specifications.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed"
+                                type="button" data-bs-toggle="collapse"
+                                data-bs-target="#faq4">
+                                    Do you supply products for supermarkets?
+                                </button>
+                            </h2>
+                            <div id="faq4" class="accordion-collapse collapse"
+                            data-bs-parent="#iejaFaq">
+                                <div class="accordion-body">
+                                    Yes, we provide supermarket racks, vegetable
+                                    racks, shopping trolleys, baskets and
+                                    different retail display fixtures.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed"
+                                type="button" data-bs-toggle="collapse"
+                                data-bs-target="#faq5">
+                                    How can I get a product quotation?
+                                </button>
+                            </h2>
+                            <div id="faq5" class="accordion-collapse collapse"
+                            data-bs-parent="#iejaFaq">
+                                <div class="accordion-body">
+                                    Fill out the enquiry form with your contact
+                                    details and product requirements. Our team
+                                    can assist with your enquiry.
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
             </div>
 
-            <div class="col-lg-6">
-               <div class="why-image">
-                  <img src="assets/images/why-us.png" alt="IEJA Racks & Interior">
-               </div>
+
+            <!-- RIGHT QUOTE FORM -->
+            <div class="col-lg-6 col-md-12">
+                <div class="quote-box">
+
+                    <h2>Get A Quick Quote</h2>
+
+                    <p>Fill out the form below for a customized pricing plan.</p>
+
+                    <form action="contact-submit.php" method="POST">
+
+                        <div class="row">
+
+                            <div class="col-12">
+                                <input type="text" name="name"
+                                placeholder="Full Name*" required>
+                            </div>
+
+                            <div class="col-md-6">
+                                <input type="email" name="email"
+                                placeholder="Email Address*" required>
+                            </div>
+
+                            <div class="col-md-6">
+                                <input type="tel" name="phone"
+                                placeholder="Phone Number*" required>
+                            </div>
+
+                            <div class="col-12">
+                                <input type="text" name="company"
+                                placeholder="Company / Business Name">
+                            </div>
+
+                            <div class="col-12">
+                                <select name="product" required>
+                                    <option value="">Select Product*</option>
+                                    <option>Display Racks</option>
+                                    <option>Supermarket Racks</option>
+                                    <option>Vegetable Racks</option>
+                                    <option>Heavy Duty Racks</option>
+                                    <option>Slotted Angle Racks</option>
+                                    <option>Shopping Trolleys</option>
+                                    <option>Plastic Crates</option>
+                                    <option>Other Products</option>
+                                </select>
+                            </div>
+
+                            <div class="col-12">
+                                <textarea name="message"
+                                placeholder="Your Message (Specify product type or dimensions)"
+                                rows="4"></textarea>
+                            </div>
+
+                            <div class="col-12">
+                                <button type="submit">
+                                    SEND ENQUIRY NOW
+                                    <span>↗</span>
+                                </button>
+                            </div>
+
+                        </div>
+
+                    </form>
+
+                </div>
             </div>
 
-         </div>
-      </div>
-   </section>
+        </div>
+    </div>
+</section>
 
 
    <!--==================================================-->
